@@ -713,7 +713,7 @@
         </a>
         <a class="specialty-tile" href="#scientific">
           <strong>Scientific &amp; Applied Research</strong>
-          <span>Domain-driven analysis, predictive modeling and scientific interpretation</span>
+          <span>Computational chemistry, scientific writing, predictive modeling and research interpretation</span>
         </a>
       </div>
 
@@ -1342,10 +1342,57 @@
       <div class="portfolio-track" id="scientific">
         <div class="track-header">
           <h3>Scientific &amp; Applied Research</h3>
-          <p>Scientific reasoning, statistical interpretation, domain-informed modeling and practical machine learning.</p>
+          <p>Original graduate research in computational chemistry, scientific interpretation, statistical analysis and applied machine learning.</p>
           <a class="track-toplink" href="#projects">Back to project categories ↑</a>
         </div>
         <div class="projects">
+
+        <article class="card" id="iron-hydrogenation">
+          <div class="experiment-plot" style="background:#edf2f8;padding:26px" role="img" aria-label="Computational Analysis of Iron-Catalyzed Hydrogenation: selected computed activation barriers in kilocalories per mole">
+            <h4>Computed activation barriers</h4>
+            <p>Selected elementary steps, kcal/mol</p>
+            <div class="experiment-bar-row"><div class="experiment-bar-label"><span>Proposed reductive elimination</span><span>12.7</span></div><div class="experiment-track"><span class="experiment-fill test" style="width:31.75%"></span></div></div>
+            <div class="experiment-bar-row"><div class="experiment-bar-label"><span>Alternative olefin insertion</span><span>26.7</span></div><div class="experiment-track"><span class="experiment-fill control" style="width:66.75%"></span></div></div>
+            <div class="experiment-bar-row"><div class="experiment-bar-label"><span>Alternative hydrogen activation</span><span>39.5</span></div><div class="experiment-track"><span class="experiment-fill control" style="width:98.75%"></span></div></div>
+          </div>
+          <div class="card-body">
+            <div class="tags">DFT · Gaussian 16 · Molecular Modeling · Scientific Research</div>
+            <h3>Computational Analysis of Iron-Catalyzed Hydrogenation</h3>
+            <p><strong>The Ohio State University | MSc Chemistry research | 2023</strong></p>
+            <section class="business-case" aria-label="Research objective">
+              <h4>Research objective</h4>
+              <p>Determine which reaction mechanism for styrene hydrogenation using an iron pincer catalyst is consistent with experimental observations. Iron offers an abundant alternative to precious metals in catalysis.</p>
+            </section>
+            <p><strong>My contribution:</strong> Constructed molecular models, optimized intermediates, located transition states, compared alternative pathways and investigated solvent effects.</p>
+            <p><strong>Findings:</strong> The proposed pathway had a calculated reductive elimination barrier of 12.7 kcal/mol. Alternative insertion and hydrogen activation steps had barriers of 26.7 and 39.5 kcal/mol, respectively. Solvent calculations suggested that lower polarity could favor reductive elimination, subject to solubility constraints.</p>
+            <p><strong>Implications:</strong> The results support retention of the central phosphorus-hydrogen bond and identify reductive elimination as a potential target for catalyst optimization.</p>
+            <p><strong>Validation:</strong> Gaussian 16, ωB97XD/def2-SVP, QST3 transition state searches, vibrational frequency analysis and intrinsic reaction coordinate calculations.</p>
+            <p class="report-note">Source: Haustein, K. (2023), MSc thesis, The Ohio State University, Chapter 2, pp. 13–37. Bars are newly drawn from reported values, not reproduced thesis figures. Barriers refer to distinct elementary steps and reference states; the analysis supports, but does not experimentally prove, the mechanism.</p>
+          </div>
+        </article>
+
+        <article class="card" id="cobalt-hydrogenation">
+          <div class="experiment-plot" style="background:#edf2f8;padding:26px" role="img" aria-label="Computational Analysis of Cobalt-Catalyzed Hydrogenation: selected computed activation barriers in kilocalories per mole">
+            <h4>Computed activation barriers</h4>
+            <p>Selected elementary steps, kcal/mol</p>
+            <div class="experiment-bar-row"><div class="experiment-bar-label"><span>Without pyridine</span><span>14.8</span></div><div class="experiment-track"><span class="experiment-fill control" style="width:92.5%"></span></div></div>
+            <div class="experiment-bar-row"><div class="experiment-bar-label"><span>Pyridine-associated pathway</span><span>9.4</span></div><div class="experiment-track"><span class="experiment-fill test" style="width:58.75%"></span></div></div>
+          </div>
+          <div class="card-body">
+            <div class="tags">DFT · Gaussian 16 · Reaction Energetics · Scientific Communication</div>
+            <h3>Computational Analysis of Cobalt-Catalyzed Hydrogenation</h3>
+            <p><strong>The Ohio State University | MSc Chemistry research | 2023</strong></p>
+            <section class="business-case" aria-label="Research objective">
+              <h4>Research objective</h4>
+              <p>Investigate how pyridine influences the energetics of a cobalt pincer catalyst and assess potential explanations for the experimentally observed increase in activity.</p>
+            </section>
+            <p><strong>My contribution:</strong> Constructed and compared molecular models of pyridine-free and pyridine-associated pathways, evaluated transition states and investigated competing mechanisms.</p>
+            <p><strong>Findings:</strong> The computed σ-bond metathesis barrier decreased from 14.8 to approximately 9.4 kcal/mol in the pyridine-associated pathway. Pyridine also introduced energetic costs for olefin insertion. An alternative cobalt dihydride insertion pathway had a calculated barrier of 52.4 kcal/mol.</p>
+            <p><strong>Implications:</strong> The comparison supports a possible explanation for the observed activity increase, while the precise experimental role of pyridine remains uncertain.</p>
+            <p><strong>Validation:</strong> Gaussian 16, ωB97XD/def2-SVP, QST3, frequency and intrinsic reaction coordinate calculations, with comparative energy profiles and molecular visualization.</p>
+            <p class="report-note">Source: Haustein, K. (2023), MSc thesis, The Ohio State University, Chapter 3, pp. 38–65. Bars are newly drawn from reported values. Values describe individual reaction-step barriers, not measured rates or overall catalytic barriers.</p>
+          </div>
+        </article>
 
         <!-- APPLIED MACHINE LEARNING: CONCRETE STRENGTH -->
         <article class="card">
@@ -1482,6 +1529,9 @@
         <span class="skill">AI Evaluation</span>
         <span class="skill">Quality Assurance</span>
         <span class="skill">Technical Documentation</span>
+        <span class="skill">Density Functional Theory</span>
+        <span class="skill">Gaussian 16 / GaussView</span>
+        <span class="skill">Scientific Writing</span>
       </div>
 
     </section>
