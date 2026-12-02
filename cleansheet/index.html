@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how a messy catalog export changes after a CSV audit and cleanup. Try the sample with CleanSheet Free or export your cleaned CSV with CleanSheet Professional.">
+  <title>CSV cleanup before import | CleanSheet</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18283b;
+      --muted: #4a5d71;
+      --blue: #234e78;
+      --navy: #173b59;
+      --line: #d7e1eb;
+      --surface: #f5f6f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: white; font: 1rem/1.6 system-ui, sans-serif; }
+    .wrap { width: min(100% - 2rem, 67rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); padding-block: 1rem; }
+    header a { color: var(--navy); font-weight: 750; text-decoration: none; }
+    a { color: var(--blue); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #1465ac; outline-offset: 4px; }
+    .hero { padding-block: clamp(2.5rem, 7vw, 5rem); background: var(--surface); }
+    h1 { font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -.045em; max-width: 20ch; margin: 0; }
+    h2 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; margin: 0 0 .75rem; }
+    h3 { margin: 0 0 .6rem; }
+    p { max-width: 68ch; margin-block: .75rem 1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.5rem 0; }
+    .button { display: inline-block; padding: .65rem 1rem; border: 1px solid var(--blue); border-radius: .4rem; font-weight: 700; text-decoration: none; background: white; }
+    .button.primary { color: white; background: var(--blue); }
+    .button:hover { box-shadow: inset 0 0 0 1px currentColor; }
+    .section { padding-block: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1rem; margin-block: 1.5rem 0; }
+    .card { min-width: 0; border: 1px solid var(--line); padding: 1rem; border-radius: .5rem; }
+    table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+    th, td { padding: .45rem .35rem; border-bottom: 1px solid var(--line); text-align: left; }
+    th { background: var(--surface); }
+    .flag { background: #fff4d9; }
+    .number { text-align: right; font-variant-numeric: tabular-nums; }
+    .note { color: var(--muted); font-size: .9rem; }
+    .steps { padding-left: 1.25rem; }
+    .steps li + li { margin-top: .5rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 1rem; color: var(--muted); }
+    @media (max-width: 27rem) {
+      .card { padding: .7rem; }
+      th, td { overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="https://payhip.com/u1796126407994336895542">Northfield Digital</a></div></header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Find CSV problems before you import</h1>
+        <p>CleanSheet flags duplicate rows, missing values and uneven columns. Audit a file for free, or use Professional to apply cleanup rules and export the result. Files are processed locally in your desktop browser.</p>
+        <div class="actions">
+          <a class="button primary" href="https://payhip.com/b/xVp2f">Get CleanSheet Free</a>
+          <a class="button" href="https://payhip.com/b/0znmc">Get Professional · €19</a>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="example">
+      <h2 id="example">What changes in a catalog export?</h2>
+      <p>This fictional example removes one exact duplicate and trims the extra spaces around “Stall mat.” The missing quantity stays blank for review, and the SKUs keep their leading zeros.</p>
+      <div class="grid">
+        <div class="card">
+          <h3 id="before">Before · 4 records</h3>
+          <table aria-labelledby="before">
+            <thead><tr><th scope="col">SKU</th><th scope="col">Product</th><th scope="col" class="number">Qty</th></tr></thead>
+            <tbody>
+              <tr><td>0019</td><td>Feed scoop</td><td class="number">12</td></tr>
+              <tr class="flag"><td>0019</td><td>Feed scoop</td><td class="number">12</td></tr>
+              <tr><td>0021</td><td class="flag">␠Stall mat␠</td><td class="number">4</td></tr>
+              <tr><td>0022</td><td>Water bucket</td><td class="flag number"><span aria-label="Blank">—</span></td></tr>
+            </tbody>
+          </table>
+          <p class="note">␠ marks an extra space. The dash shows a blank cell.</p>
+          <a href="data:text/csv;charset=utf-8,sku%2Cproduct%2Cquantity%0A0019%2CFeed%20scoop%2C12%0A0019%2CFeed%20scoop%2C12%0A0021%2C%22%20Stall%20mat%20%22%2C4%0A0022%2CWater%20bucket%2C%0A" download="catalog-sample.csv">Download the sample CSV</a>
+        </div>
+        <div class="card">
+          <h3 id="after">After · 3 records</h3>
+          <table aria-labelledby="after">
+            <thead><tr><th scope="col">SKU</th><th scope="col">Product</th><th scope="col" class="number">Qty</th></tr></thead>
+            <tbody>
+              <tr><td>0019</td><td>Feed scoop</td><td class="number">12</td></tr>
+              <tr><td>0021</td><td>Stall mat</td><td class="number">4</td></tr>
+              <tr><td>0022</td><td>Water bucket</td><td class="flag number"><span aria-label="Blank">—</span></td></tr>
+            </tbody>
+          </table>
+          <p class="note">One missing quantity remains. Review it against the source before import.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="workflow">
+      <h2 id="workflow">Try it with your own export</h2>
+      <ol class="steps">
+        <li>Open your CSV in CleanSheet Free and review its findings.</li>
+        <li>In Professional, select the cleaning rules you want and preview what changes.</li>
+        <li>Save a new CSV and the JSON change report. Keep your original export for reference.</li>
+      </ol>
+      <p class="note">CleanSheet supports UTF‑8 CSV files. See the <a href="https://payhip.com/b/0znmc">product listing</a> for desktop browser requirements.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="https://payhip.com/u1796126407994336895542/contact">Contact Northfield Digital</a></div></footer>
+</body>
+</html>
