@@ -228,6 +228,25 @@
       background: #edf2f8;
     }
 
+    .crm-preview {
+      display: block;
+      overflow: hidden;
+      background: #f3f4f6;
+    }
+
+    .card .crm-preview img {
+      height: 255px;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    @media (max-width: 760px) {
+      .card .crm-preview img {
+        height: auto;
+        aspect-ratio: 1.75;
+      }
+    }
+
     .card-body {
       padding: 26px;
     }
@@ -727,9 +746,9 @@
 
         <!-- PHOTOGRAPHY CRM & WORKFLOW CASE STUDY -->
         <article class="card" id="photography-crm">
-          <div class="workflow-preview" aria-label="Photography CRM workflow: intake, production, delivery">
-            <span>Client intake</span><span>Project tracking</span><span>Delivery &amp; reporting</span>
-          </div>
+          <a class="crm-preview" href="photography-crm-case-study.html" aria-label="View the photography CRM case study and application screenshots">
+            <img src="projects/photography-crm/screenshots/projects.webp" alt="Studio Merkbeeld demo projects dashboard with workflow stages, weekly hours, payment status and active work" width="1600" height="723" loading="lazy">
+          </a>
           <div class="card-body">
             <div class="tags">AI-assisted development · Node.js · SQLite · Workflow Design</div>
             <h3>Photography CRM &amp; Client Workflow</h3>
@@ -740,7 +759,10 @@
             </section>
             <p>I translated the business owner's needs into a workflow, used AI to assist development and iterated the prototype in response to user feedback. The application supports client and project records, workflow stages, time tracking, delivery deadlines and reporting.</p>
             <p>Test scenarios cover workspace and client separation, access invitations, project intake, time tracking and delivery workflows.</p>
-            <p class="report-note">AI-assisted beta prototype, not a verified production deployment. No real client records, business credentials or private workspace links are included in this portfolio. Operational savings have not yet been measured.</p>
+            <div class="card-links">
+              <a href="photography-crm-case-study.html">Read Case Study &amp; View Screenshots</a>
+            </div>
+            <p class="report-note">AI-assisted prototype shown with demo data. Private workspace and source repository are not shared. Production deployment and operational savings have not yet been verified.</p>
           </div>
         </article>
 

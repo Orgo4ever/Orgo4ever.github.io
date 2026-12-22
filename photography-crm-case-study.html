@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An AI-assisted photography CRM and project workflow prototype case study by Kyle Haustein, featuring actual demo screenshots.">
+  <title>Photography CRM &amp; Client Workflow | Kyle Haustein</title>
+  <style>
+    :root { --navy:#14243a; --blue:#2563eb; --muted:#58677a; --line:#e2e8f0; --bg:#f8fafc; --white:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif; line-height:1.65; color:var(--navy); background:var(--bg); }
+    a { color:var(--blue); }
+    a:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
+    .container { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
+    header,footer { background:var(--white); border-bottom:1px solid var(--line); }
+    nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .logo { font-weight:800; color:var(--navy); font-size:1.2rem; text-decoration:none; }
+    .logo span { color:var(--blue); }
+    .back { font-weight:650; font-size:.92rem; text-decoration:none; }
+    .intro { padding:56px 0 28px; }
+    .tags { font-size:.78rem; font-weight:800; text-transform:uppercase; color:var(--blue); letter-spacing:.05em; }
+    h1 { font-size:clamp(2.1rem,5vw,3.65rem); line-height:1.13; letter-spacing:-.045em; margin:14px 0 14px; max-width:900px; }
+    .lead { max-width:800px; font-size:1.1rem; color:var(--muted); margin:0; }
+    h2 { font-size:clamp(1.45rem,3vw,2rem); line-height:1.25; letter-spacing:-.025em; margin:0 0 16px; }
+    h3 { font-size:1.2rem; line-height:1.35; margin:0 0 6px; }
+    p { margin:0 0 14px; }
+    .overview { background:var(--white); padding:26px; border:1px solid var(--line); border-radius:12px; display:grid; grid-template-columns:1fr 1fr; gap:24px 32px; }
+    .overview p,.screen-copy p,.assurance p,.assurance li { color:var(--muted); }
+    .overview p:last-child { margin-bottom:0; }
+    .gallery { margin-top:45px; }
+    .notice { max-width:850px; color:var(--muted); margin:0 0 22px; }
+    .screen { margin:0 0 22px; background:var(--white); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 5px 18px rgba(20,36,58,.035); }
+    .screen-copy { padding:22px 24px 14px; }
+    .screen-copy p { max-width:850px; margin:0; }
+    figure { margin:0; }
+    figure > a { display:block; border-top:1px solid var(--line); }
+    figure img { width:100%; height:auto; display:block; background:#f3f4f6; }
+    figcaption { padding:10px 24px 15px; font-weight:600; font-size:.86rem; }
+    .assurance { padding:26px; background:var(--white); border:1px solid var(--line); border-radius:12px; margin:38px 0; }
+    .assurance ul { padding-left:1.3rem; margin:0 0 16px; }
+    .assurance li + li { margin-top:6px; }
+    .button { display:inline-block; padding:11px 19px; background:var(--blue); color:var(--white); font-weight:700; text-decoration:none; border-radius:8px; }
+    footer { border-top:1px solid var(--line); border-bottom:none; margin-top:48px; padding:23px 0; color:var(--muted); font-size:.9rem; }
+    @media(max-width:760px){ .container{width:calc(100% - 32px)} .intro{padding:35px 0 24px} .overview{grid-template-columns:1fr;padding:20px;gap:18px} .screen-copy{padding:18px 16px 12px} figcaption{padding:10px 16px 14px} .assurance{padding:20px} }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Navigation">
+      <a class="logo" href="index.html">KH<span>.</span> Analytics</a>
+      <a class="back" href="index.html#photography-crm">Back to portfolio</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div class="tags">AI-assisted development · Node.js · SQLite · Workflow design</div>
+      <h1>Photography CRM &amp; Client Workflow</h1>
+      <p class="lead">A browser-based workflow prototype for an independent photography and videography business, designed to organize client records, project stages, time tracking, deadlines and operational reporting.</p>
+    </section>
+    <section class="overview" aria-label="Project overview">
+      <div>
+        <h3>Business problem</h3>
+        <p>The business needed one place to coordinate client information, shoot preparation, editing, delivery and administrative work. Disconnected records make it harder to see what needs attention and track the effort behind projects.</p>
+      </div>
+      <div>
+        <h3>My contribution</h3>
+        <p>I gathered the business owner's requirements, designed the workflow, used AI to assist application development and iterated the prototype based on feedback. The aim was to simplify a real operational process rather than add AI features for their own sake.</p>
+      </div>
+    </section>
+    <section class="gallery" aria-label="Application screenshots">
+      <h2>Application walkthrough</h2>
+      <p class="notice">Original screenshots from the Studio Merkbeeld demo build. Demonstration records and figures are not actual customer or business performance data. Select any image to view it at full size.</p>
+      
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Project dashboard and workflow visibility</h3>
+          <p id="caption-projects">A central view of projects, their workflow stages, payment status, shoot dates and upcoming or overdue work. The weekly hours summary and timer bring operational information into the same workspace.</p>
+        </div>
+        <figure>
+          <a href="projects/photography-crm/screenshots/projects.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size project dashboard and workflow visibility screenshot">
+            <img src="projects/photography-crm/screenshots/projects.webp" width="1600" height="723" alt="Projects dashboard showing a weekly hours summary, project list with stage, shoot date and payment, a time-entry panel and active-work tracker" aria-describedby="caption-projects" fetchpriority="high">
+          </a>
+          <figcaption><a href="projects/photography-crm/screenshots/projects.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Structured client intake</h3>
+          <p id="caption-clients">Searchable client records capture business details, contact information, preferences and photo-sharing permission in consistent fields. The form includes an option to prepare follow-up drafts.</p>
+        </div>
+        <figure>
+          <a href="projects/photography-crm/screenshots/clients.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size structured client intake screenshot">
+            <img src="projects/photography-crm/screenshots/clients.webp" width="1600" height="712" alt="Client search and intake form with business name, industry, contact fields, photo sharing permission and follow-up draft checkbox" aria-describedby="caption-clients" loading="lazy">
+          </a>
+          <figcaption><a href="projects/photography-crm/screenshots/clients.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Time tracking and work history</h3>
+          <p id="caption-time-tracking">Time can be recorded through a timer or entered retrospectively by project and activity. A weekly overview helps reconcile recorded work and understand where time is spent.</p>
+        </div>
+        <figure>
+          <a href="projects/photography-crm/screenshots/time-tracking.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size time tracking and work history screenshot">
+            <img src="projects/photography-crm/screenshots/time-tracking.webp" width="1600" height="679" alt="Project and activity timer, retrospective work log, and weekly time entry overview" aria-describedby="caption-time-tracking" loading="lazy">
+          </a>
+          <figcaption><a href="projects/photography-crm/screenshots/time-tracking.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Reporting and business insight</h3>
+          <p id="caption-reports">The reporting screen groups delivered-project measures by month, project, client, service and industry. Revenue, direct costs, hours and contribution provide a basis for identifying business patterns once populated with real data.</p>
+        </div>
+        <figure>
+          <a href="projects/photography-crm/screenshots/reports.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size reporting and business insight screenshot">
+            <img src="projects/photography-crm/screenshots/reports.webp" width="1600" height="715" alt="Reports interface with year filter and revenue, direct costs, contribution and hours grouped by month, project, client, service and industry" aria-describedby="caption-reports" loading="lazy">
+          </a>
+          <figcaption><a href="projects/photography-crm/screenshots/reports.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Configurable delivery rules</h3>
+          <p id="caption-settings">Studio settings define the time zone, currency, delivery target in working days and non-working dates, supporting consistent deadline calculation without hard-coding a single schedule.</p>
+        </div>
+        <figure>
+          <a href="projects/photography-crm/screenshots/settings.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size configurable delivery rules screenshot">
+            <img src="projects/photography-crm/screenshots/settings.webp" width="1600" height="710" alt="Workspace settings for display name, time zone, currency, delivery target in working days and non-working dates" aria-describedby="caption-settings" loading="lazy">
+          </a>
+          <figcaption><a href="projects/photography-crm/screenshots/settings.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+    </section>
+    <section class="assurance">
+      <h2>Quality considerations &amp; project status</h2>
+      <p>The project uses human-defined requirements and review rather than treating AI-generated code as automatically reliable. The private source repository documents test scenarios covering:</p>
+      <ul>
+        <li>Workspace and client separation, invitations and access revocation.</li>
+        <li>Project intake, workflow transitions, time tracking and delivery deadline handling.</li>
+        <li>Follow-up drafts intended for human approval before sending.</li>
+      </ul>
+      <p><strong>Current status:</strong> An AI-assisted prototype with a documented testing approach. The screenshots demonstrate the interface and workflow; they do not establish production readiness, verified security, regulatory compliance or measured time savings. The source repository and private workspace remain private.</p>
+    </section>
+    <a class="button" href="index.html#photography-crm">Back to portfolio</a>
+  </main>
+  <footer><div class="container">© 2026 Kyle Haustein · AI Implementation &amp; Quality</div></footer>
+</body>
+</html>
