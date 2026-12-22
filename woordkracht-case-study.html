@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Woordkracht 1000 by Kyle Haustein: an AI-assisted Dutch vocabulary learning app with structured recall, spaced review, progress controls and mobile interface screenshots.">
+  <title>Woordkracht 1000 | Kyle Haustein</title>
+  <style>
+    :root { --navy:#14243a; --blue:#2563eb; --muted:#58677a; --line:#e2e8f0; --bg:#f8fafc; --white:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif; line-height:1.65; color:var(--navy); background:var(--bg); }
+    a { color:var(--blue); }
+    a:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
+    .container { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
+    header,footer { background:var(--white); border-bottom:1px solid var(--line); }
+    nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .logo { font-weight:800; color:var(--navy); font-size:1.2rem; text-decoration:none; }
+    .logo span { color:var(--blue); }
+    .back { font-weight:650; font-size:.92rem; text-decoration:none; }
+    .intro { padding:56px 0 28px; }
+    .tags { font-size:.78rem; font-weight:800; text-transform:uppercase; color:var(--blue); letter-spacing:.05em; }
+    h1 { font-size:clamp(2.1rem,5vw,3.65rem); line-height:1.13; letter-spacing:-.045em; margin:14px 0; }
+    .lead { max-width:800px; font-size:1.1rem; color:var(--muted); margin:0; }
+    h2 { font-size:clamp(1.45rem,3vw,2rem); line-height:1.25; letter-spacing:-.025em; margin:0 0 16px; }
+    h3 { font-size:1.15rem; line-height:1.35; margin:0 0 6px; }
+    p { margin:0 0 14px; }
+    .overview { background:var(--white); padding:26px; border:1px solid var(--line); border-radius:12px; display:grid; grid-template-columns:1fr 1fr; gap:24px 32px; }
+    .overview p,.screen p,.assurance p,.assurance li,.notice { color:var(--muted); }
+    .overview p:last-child { margin-bottom:0; }
+    .gallery { margin-top:42px; }
+    .notice { max-width:850px; margin:0 0 22px; }
+    .screens { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    .screen { min-width:0; display:flex; flex-direction:column; padding:22px; background:var(--white); border:1px solid var(--line); border-radius:12px; box-shadow:0 5px 18px rgba(20,36,58,.035); }
+    .screen p { margin:0 0 18px; }
+    figure { margin:auto 0 0; }
+    figure > a { display:block; border-radius:10px; overflow:hidden; border:1px solid var(--line); max-width:300px; margin:auto; }
+    figure img { width:100%; height:auto; display:block; background:#f3f4f6; }
+    figcaption { padding:10px 0 0; text-align:center; font-weight:600; font-size:.86rem; }
+    .assurance { padding:26px; background:var(--white); border:1px solid var(--line); border-radius:12px; margin:38px 0; }
+    .assurance ul { padding-left:1.3rem; margin:0 0 16px; }
+    .assurance li + li { margin-top:6px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .button { display:inline-block; padding:11px 19px; background:var(--blue); color:var(--white); font-weight:700; text-decoration:none; border-radius:8px; }
+    .button.secondary { background:var(--white); color:var(--blue); border:1px solid var(--blue); }
+    footer { border-top:1px solid var(--line); border-bottom:none; margin-top:48px; padding:23px 0; color:var(--muted); font-size:.9rem; }
+    @media(max-width:760px){ .container{width:calc(100% - 32px)} .intro{padding:35px 0 24px} .overview{grid-template-columns:1fr;padding:20px;gap:18px} .screens{grid-template-columns:1fr} .screen{padding:18px 16px;} .assurance{padding:20px} }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Navigation">
+      <a class="logo" href="index.html">KH<span>.</span> Analytics</a>
+      <a class="back" href="index.html#dutch-learning">Back to portfolio</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div class="tags">AI-assisted development · Python · Streamlit · Learning Design</div>
+      <h1>Woordkracht 1000</h1>
+      <p class="lead">A mobile-friendly Dutch vocabulary trainer built around an everyday problem: recognizing familiar words is easier than recalling them when you need to speak.</p>
+    </section>
+    <section class="overview" aria-label="Project overview">
+      <div><h3>Learning problem</h3><p>After moving to the Netherlands, I wanted a more targeted way to practice vocabulary, identify gaps and measure active recall. General flashcard repetition did not always reflect the ability to produce a word independently.</p></div>
+      <div><h3>My contribution</h3><p>I defined the learning workflow and mastery rules, used AI to assist application development and iterated the tool for practical mobile use. The Streamlit interface combines vocabulary study, scheduled review, typed recall, customizable practice and searchable records.</p></div>
+    </section>
+    <section class="gallery" aria-label="Application screenshots">
+      <h2>Application walkthrough</h2>
+      <p class="notice">Original mobile screenshots of the Streamlit application. The displayed progress counts reflect a study-session snapshot, not a validated learning outcome. Select an image to open it at full size.</p>
+      <div class="screens">
+        <article class="screen">
+          <h3>Study overview</h3>
+          <p>The study interface distinguishes introduced words from verified recall, so familiarity is not counted as mastery. Its navigation separates scheduled study, free practice, word search, progress and settings.</p>
+          <figure>
+            <a href="projects/woordkracht/screenshots/study-overview.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size study overview screenshot">
+              <img src="projects/woordkracht/screenshots/study-overview.webp" alt="Woordkracht study overview with navigation and separate verified and introduced counts" width="738" height="1600" fetchpriority="high">
+            </a>
+            <figcaption><a href="projects/woordkracht/screenshots/study-overview.webp" target="_blank" rel="noopener noreferrer">View original screenshot</a></figcaption>
+          </figure>
+        </article>
+        <article class="screen">
+          <h3>Scheduled flashcard review</h3>
+          <p>Review cards test recognition by asking the learner to recall an English meaning before revealing it. Dutch pronunciation and a familiarity check support efficient practice; typed Dutch recall is a separate mastery check.</p>
+          <figure>
+            <a href="projects/woordkracht/screenshots/flashcard-review.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size scheduled flashcard review screenshot">
+              <img src="projects/woordkracht/screenshots/flashcard-review.webp" alt="Dutch-to-English flashcard for nu eenmaal with pronunciation, reveal and skip controls" width="738" height="1600" loading="lazy">
+            </a>
+            <figcaption><a href="projects/woordkracht/screenshots/flashcard-review.webp" target="_blank" rel="noopener noreferrer">View original screenshot</a></figcaption>
+          </figure>
+        </article>
+        <article class="screen">
+          <h3>Repeatable practice decks</h3>
+          <p>The learner selects a word pool and deck size, then repeats or shuffles the deck. This ungraded practice deliberately leaves scheduled review dates and mastery data unchanged.</p>
+          <figure>
+            <a href="projects/woordkracht/screenshots/free-practice.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size repeatable practice decks screenshot">
+              <img src="projects/woordkracht/screenshots/free-practice.webp" alt="Free practice tab with vocabulary source, deck size and build deck button" width="738" height="1600" loading="lazy">
+            </a>
+            <figcaption><a href="projects/woordkracht/screenshots/free-practice.webp" target="_blank" rel="noopener noreferrer">View original screenshot</a></figcaption>
+          </figure>
+        </article>
+        <article class="screen">
+          <h3>Searchable vocabulary library</h3>
+          <p>Search in Dutch or English and filter by topic or learning status to locate weak or missing vocabulary. The library supplements the daily review queue with learner-directed exploration.</p>
+          <figure>
+            <a href="projects/woordkracht/screenshots/library.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size searchable vocabulary library screenshot">
+              <img src="projects/woordkracht/screenshots/library.webp" alt="Vocabulary library with English or Dutch search, category and learning status filters" width="738" height="1600" loading="lazy">
+            </a>
+            <figcaption><a href="projects/woordkracht/screenshots/library.webp" target="_blank" rel="noopener noreferrer">View original screenshot</a></figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+    <section class="assurance">
+      <h2>Quality controls and design decisions</h2>
+      <ul>
+        <li><strong>Conservative measurement:</strong> the documented rule requires two correct English-to-Dutch typed recalls on separate dates before a word becomes verified. Flashcard recognition alone does not qualify.</li>
+        <li><strong>State integrity:</strong> free practice must not change saved mastery, review dates or the daily goal.</li>
+        <li><strong>Progress persistence:</strong> browser-local storage is supplemented by a JSON backup and restore mechanism; it is not automatic cross-device synchronization.</li>
+        <li><strong>Documented test scenarios:</strong> scheduling, the mastery rule, introductory-word filtering, vocabulary changes and backup compatibility.</li>
+      </ul>
+      <p><strong>Scope and limitations:</strong> The project contains an original 1,000-entry word bank. Its documented default study pool excludes estimated beginner words, leaving a smaller A2+ candidate set. Difficulty labels are estimates, not official CEFR classifications. The app is a personal learning tool, not an independently validated assessment or proof of learning effectiveness.</p>
+    </section>
+    <div class="actions">
+      <a class="button" href="https://github.com/Orgo4ever/Woordkracht-1000" target="_blank" rel="noopener noreferrer">Source code &amp; documentation</a>
+      <a class="button secondary" href="index.html#dutch-learning">Back to portfolio</a>
+    </div>
+  </main>
+  <footer><div class="container">© 2026 Kyle Haustein · AI Implementation &amp; Quality</div></footer>
+</body>
+</html>

@@ -247,6 +247,29 @@
       }
     }
 
+    .learning-preview {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: center;
+      justify-items: center;
+      gap: 6px;
+      padding: 12px 16px;
+      min-height: 255px;
+      background: #edf2f8;
+    }
+
+    .card .learning-preview img {
+      width: 100%;
+      height: 231px;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    @media (max-width: 760px) {
+      .learning-preview { min-height: 0; padding: 10px; }
+      .card .learning-preview img { height: auto; aspect-ratio: 738 / 1600; }
+    }
+
     .card-body {
       padding: 26px;
     }
@@ -766,26 +789,48 @@
           </div>
         </article>
 
-        <!-- DUTCH LEARNING APPLICATIONS -->
+        <!-- WOORDKRACHT VOCABULARY APPLICATION -->
         <article class="card" id="dutch-learning">
-          <div class="workflow-preview" aria-label="Learning workflow: learn, recall, review progress">
-            <span>Learn</span><span>Practice &amp; recall</span><span>Review progress</span>
+          <a class="learning-preview" href="woordkracht-case-study.html" aria-label="View Woordkracht vocabulary app case study and screenshots">
+            <img src="projects/woordkracht/screenshots/study-overview.webp" alt="Mobile study overview with introduced and verified word counts" width="738" height="1600" loading="lazy">
+            <img src="projects/woordkracht/screenshots/flashcard-review.webp" alt="Dutch vocabulary flashcard with pronunciation and reveal controls" width="738" height="1600" loading="lazy">
+            <img src="projects/woordkracht/screenshots/free-practice.webp" alt="Configurable vocabulary practice deck" width="738" height="1600" loading="lazy">
+          </a>
+          <div class="card-body">
+            <div class="tags">AI-assisted development · Python · Streamlit · Learning Design</div>
+            <h3>Woordkracht 1000 | Dutch Vocabulary Trainer</h3>
+            <section class="business-case" aria-label="Learning use case">
+              <h4>Learning use case</h4>
+              <p><strong>Problem:</strong> Recognizing a Dutch word does not necessarily mean being able to use it in conversation. As an adult learner, I needed structured, repeatable practice that targets gaps.</p>
+              <p><strong>Solution:</strong> Combine flashcards, typed recall, spaced review, configurable decks and explicit mastery criteria in a mobile-friendly learning tool.</p>
+            </section>
+            <p>I translated my learning needs into an AI-assisted application with a curated word bank, review logic, progress tracking and a searchable vocabulary library. Verified mastery requires correct typed recall on two separate dates, rather than simply recognizing a flashcard.</p>
+            <div class="card-links">
+              <a href="woordkracht-case-study.html">Read Case Study &amp; View Screenshots</a>
+              <a href="https://github.com/Orgo4ever/Woordkracht-1000" target="_blank" rel="noopener noreferrer">Source Code &amp; Documentation</a>
+            </div>
+            <p class="report-note">Personal learning tool, not an official CEFR assessment. The target is 1,000 useful words; the documented active A2+ subset is smaller. No learning-effectiveness study has been conducted.</p>
+          </div>
+        </article>
+
+        <!-- B1 READING TRAINER APPLICATION -->
+        <article class="card" id="b1-reading-trainer">
+          <div class="workflow-preview" aria-label="Reading workflow: study vocabulary, read, answer questions, review">
+            <span>Study vocabulary</span><span>Read &amp; answer</span><span>Review progress</span>
           </div>
           <div class="card-body">
             <div class="tags">AI-assisted development · Python · Streamlit · Learning Design</div>
-            <h3>Dutch Learning Tools | Vocabulary &amp; Reading</h3>
-            <section class="business-case" aria-label="Business case">
+            <h3>B1 Reading Trainer | Dutch Reading Practice</h3>
+            <section class="business-case" aria-label="Learning use case">
               <h4>Learning use case</h4>
-              <p><strong>Problem:</strong> As an adult learning Dutch, I needed structured practice that adapts to my progress and goes beyond recognizing familiar words.</p>
-              <p><strong>Solution:</strong> Build independent vocabulary and B1 reading applications with review schedules, active recall and progress tracking.</p>
+              <p><strong>Problem:</strong> Exam preparation requires more than vocabulary recognition: learners need structured reading practice and feedback on comprehension.</p>
+              <p><strong>Solution:</strong> Develop an independent reading trainer with a daily study plan, vocabulary review, reading lessons, questions and progress tracking.</p>
             </section>
-            <p>Woordkracht 1000 combines flashcards, typed recall, spaced repetition and customizable practice decks. B1 Reading Trainer combines a daily study plan, 143 curated vocabulary items and 12 original reading lessons with 48 questions, as documented in its starter curriculum.</p>
-            <p>Both projects use explicit mastery criteria rather than treating initial recognition as proven recall. I used AI-assisted development to translate learning needs into practical tools with structured feedback and measurable progress.</p>
+            <p>The documented starter curriculum includes 143 vocabulary items and 12 original reading lessons with 48 questions. I used AI-assisted development to organize structured learning and feedback into a practical application.</p>
             <div class="card-links">
-              <a href="https://github.com/Orgo4ever/Woordkracht-1000" target="_blank" rel="noopener noreferrer">Vocabulary App &amp; Code</a>
-              <a href="https://github.com/Orgo4ever/B1-Reading-Trainer" target="_blank" rel="noopener noreferrer">Reading Trainer &amp; Code</a>
+              <a href="https://github.com/Orgo4ever/B1-Reading-Trainer" target="_blank" rel="noopener noreferrer">Source Code &amp; Documentation</a>
             </div>
-            <p class="report-note">Personal learning tools, not official exam materials or validated CEFR assessments. No learner progress or private deployment credentials are shared here.</p>
+            <p class="report-note">Personal practice tool, not official exam material or a validated CEFR assessment.</p>
           </div>
         </article>
 
