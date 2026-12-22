@@ -228,20 +228,20 @@
       background: #edf2f8;
     }
 
-    .crm-preview {
+    .crm-preview, .b1-preview {
       display: block;
       overflow: hidden;
       background: #f3f4f6;
     }
 
-    .card .crm-preview img {
+    .card .crm-preview img, .card .b1-preview img {
       height: 255px;
       object-fit: cover;
       object-position: center top;
     }
 
     @media (max-width: 760px) {
-      .card .crm-preview img {
+      .card .crm-preview img, .card .b1-preview img {
         height: auto;
         aspect-ratio: 1.75;
       }
@@ -838,9 +838,9 @@
 
         <!-- B1 READING TRAINER APPLICATION -->
         <article class="card" id="b1-reading-trainer">
-          <div class="workflow-preview" aria-label="Reading workflow: study vocabulary, read, answer questions, review">
-            <span>Study vocabulary</span><span>Read &amp; answer</span><span>Review progress</span>
-          </div>
+          <a class="b1-preview" href="b1-reading-case-study.html" aria-label="View B1 Reading Trainer case study and screenshots">
+            <img src="projects/b1-reading/screenshots/daily-plan.webp" alt="Desktop B1 Reading Trainer daily plan with vocabulary queue, study metrics and next reading lesson" width="1910" height="856" loading="lazy">
+          </a>
           <div class="card-body">
             <div class="tags">AI-assisted development · Python · Streamlit · Learning Design</div>
             <h3>B1 Reading Trainer | Dutch Reading Practice</h3>
@@ -849,8 +849,9 @@
               <p><strong>Problem:</strong> Exam preparation requires more than vocabulary recognition: learners need structured reading practice and feedback on comprehension.</p>
               <p><strong>Solution:</strong> Develop an independent reading trainer with a daily study plan, vocabulary review, reading lessons, questions and progress tracking.</p>
             </section>
-            <p>The documented starter curriculum includes 143 vocabulary items and 12 original reading lessons with 48 questions. I used AI-assisted development to organize structured learning and feedback into a practical application.</p>
+            <p>I used AI-assisted development to organize a documented starter curriculum of 143 vocabulary items and 12 original reading lessons with 48 questions. Scheduled review, typed recall, progress tracking, Google Sheets sync when configured, and a reserved unseen practice exam support a more structured preparation workflow.</p>
             <div class="card-links">
+              <a href="b1-reading-case-study.html">Read Case Study &amp; View Screenshots</a>
               <a href="https://github.com/Orgo4ever/B1-Reading-Trainer" target="_blank" rel="noopener noreferrer">Source Code &amp; Documentation</a>
             </div>
             <p class="report-note">Personal practice tool, not official exam material or a validated CEFR assessment.</p>

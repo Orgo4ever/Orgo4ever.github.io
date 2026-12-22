@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="B1 Reading Trainer by Kyle Haustein: an AI-assisted Dutch exam preparation app featuring structured review, original lessons, independent assessment and progress controls.">
+  <title>B1 Reading Trainer | Kyle Haustein</title>
+  <style>
+    :root { --navy:#14243a; --blue:#2563eb; --muted:#58677a; --line:#e2e8f0; --bg:#f8fafc; --white:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif; line-height:1.65; color:var(--navy); background:var(--bg); }
+    a { color:var(--blue); }
+    a:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
+    .container { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
+    header,footer { background:var(--white); border-bottom:1px solid var(--line); }
+    nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .logo { font-weight:800; color:var(--navy); font-size:1.2rem; text-decoration:none; }
+    .logo span { color:var(--blue); }
+    .back { font-weight:650; font-size:.92rem; text-decoration:none; }
+    .intro { padding:56px 0 28px; }
+    .tags { font-size:.78rem; font-weight:800; text-transform:uppercase; color:var(--blue); letter-spacing:.05em; }
+    h1 { font-size:clamp(2.1rem,5vw,3.65rem); line-height:1.13; letter-spacing:-.045em; margin:14px 0 14px; max-width:900px; }
+    .lead { max-width:800px; font-size:1.1rem; color:var(--muted); margin:0; }
+    h2 { font-size:clamp(1.45rem,3vw,2rem); line-height:1.25; letter-spacing:-.025em; margin:0 0 16px; }
+    h3 { font-size:1.2rem; line-height:1.35; margin:0 0 6px; }
+    p { margin:0 0 14px; }
+    .overview { background:var(--white); padding:26px; border:1px solid var(--line); border-radius:12px; display:grid; grid-template-columns:1fr 1fr; gap:24px 32px; }
+    .overview p,.screen-copy p,.assurance p,.assurance li { color:var(--muted); }
+    .overview p:last-child { margin-bottom:0; }
+    .gallery { margin-top:45px; }
+    .notice { max-width:850px; color:var(--muted); margin:0 0 22px; }
+    .screen { margin:0 0 22px; background:var(--white); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 5px 18px rgba(20,36,58,.035); }
+    .screen-copy { padding:22px 24px 14px; }
+    .screen-copy p { max-width:850px; margin:0; }
+    figure { margin:0; }
+    figure > a { display:block; border-top:1px solid var(--line); }
+    figure img { width:100%; height:auto; display:block; background:#f3f4f6; }
+    figcaption { padding:10px 24px 15px; font-weight:600; font-size:.86rem; }
+    .assurance { padding:26px; background:var(--white); border:1px solid var(--line); border-radius:12px; margin:38px 0; }
+    .assurance ul { padding-left:1.3rem; margin:0 0 16px; }
+    .assurance li + li { margin-top:6px; }
+    .button { display:inline-block; padding:11px 19px; background:var(--blue); color:var(--white); font-weight:700; text-decoration:none; border-radius:8px; }
+    footer { border-top:1px solid var(--line); border-bottom:none; margin-top:48px; padding:23px 0; color:var(--muted); font-size:.9rem; }
+    @media(max-width:760px){ .container{width:calc(100% - 32px)} .intro{padding:35px 0 24px} .overview{grid-template-columns:1fr;padding:20px;gap:18px} .screen-copy{padding:18px 16px 12px} figcaption{padding:10px 16px 14px} .assurance{padding:20px} }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .button.secondary { background:var(--white); color:var(--blue); border:1px solid var(--blue); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Navigation">
+      <a class="logo" href="index.html">KH<span>.</span> Analytics</a>
+      <a class="back" href="index.html#b1-reading-trainer">Back to portfolio</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div class="tags">AI-assisted development · Python · Streamlit · Data Integrity · Learning Design</div>
+      <h1>B1 Reading Trainer</h1>
+      <p class="lead">A vocabulary-first Dutch reading preparation application designed to support disciplined daily study and a more meaningful assessment of readiness for the NT2 Programma I reading exam.</p>
+    </section>
+    <section class="overview" aria-label="Project overview">
+      <div>
+        <h3>Learning problem</h3>
+        <p>Preparing for a reading exam requires relevant vocabulary, comprehension practice and reliable feedback on progress. Repeatedly studying the same exam content can create false confidence about performance on unfamiliar texts.</p>
+      </div>
+      <div>
+        <h3>My contribution</h3>
+        <p>I used AI-assisted development to create a structured Streamlit application with 143 curated vocabulary items, 12 original reading lessons and 48 comprehension questions. I defined learning routines, conservative mastery criteria, progress records and a separate unseen assessment resource.</p>
+      </div>
+    </section>
+    <section class="gallery" aria-label="Application screenshots">
+      <h2>Application walkthrough</h2>
+      <p class="notice">Original desktop screenshots from the personal B1 Reading Trainer. Visible learning counts and mock-entry fields are study-session interface snapshots, not validated exam results. Select any image to open it at full resolution.</p>
+            <section class="screen">
+        <div class="screen-copy">
+          <h3>Daily learning plan</h3>
+          <p id="caption-daily-plan">The dashboard organizes daily study into vocabulary and reading activities. It shows the daily target, scheduled review and lessons completed so the learner can quickly see what to work on.</p>
+        </div>
+        <figure>
+          <a href="projects/b1-reading/screenshots/daily-plan.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size daily learning plan screenshot">
+            <img src="projects/b1-reading/screenshots/daily-plan.webp" width="1910" height="856" alt="Daily B1 reading practice with new word, review and reading-session counts, a vocabulary exercise and next lesson" aria-describedby="caption-daily-plan" fetchpriority="high">
+          </a>
+          <figcaption><a href="projects/b1-reading/screenshots/daily-plan.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Vocabulary studio and active recall</h3>
+          <p id="caption-vocabulary-studio">Flashcards and typed recall serve different learning functions. Spaced review schedules practice, while the documented mastery rule requires successful reviews and correct typing on two separate days.</p>
+        </div>
+        <figure>
+          <a href="projects/b1-reading/screenshots/vocabulary-studio.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size vocabulary studio and active recall screenshot">
+            <img src="projects/b1-reading/screenshots/vocabulary-studio.webp" width="1917" height="866" alt="Vocabulary studio with flashcard, type-from-memory and browse-vocabulary tabs and a scheduled card" aria-describedby="caption-vocabulary-studio" loading="lazy">
+          </a>
+          <figcaption><a href="projects/b1-reading/screenshots/vocabulary-studio.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Original reading lessons</h3>
+          <p id="caption-reading-lesson">The starter curriculum includes 12 original passages, each with four comprehension questions and English explanations. Optional vocabulary help supports reading for meaning without requiring word-for-word translation.</p>
+        </div>
+        <figure>
+          <a href="projects/b1-reading/screenshots/reading-lesson.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size original reading lessons screenshot">
+            <img src="projects/b1-reading/screenshots/reading-lesson.webp" width="1917" height="865" alt="A structured B1 reading lesson with topic information, an original Dutch passage and optional vocabulary help" aria-describedby="caption-reading-lesson" loading="lazy">
+          </a>
+          <figcaption><a href="projects/b1-reading/screenshots/reading-lesson.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Separate practice from assessment</h3>
+          <p id="caption-exam-prep">The app reserves the 2025 reading booklet outside the practice curriculum as an unseen benchmark. It distinguishes original practice questions from official exams and provides a form to record a timed mock score, duration and difficulties.</p>
+        </div>
+        <figure>
+          <a href="projects/b1-reading/screenshots/exam-prep.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size separate practice from assessment screenshot">
+            <img src="projects/b1-reading/screenshots/exam-prep.webp" width="1912" height="862" alt="Exam preparation page explaining the held-out 2025 booklet and a form to log a timed mock score and time" aria-describedby="caption-exam-prep" loading="lazy">
+          </a>
+          <figcaption><a href="projects/b1-reading/screenshots/exam-prep.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+      <section class="screen">
+        <div class="screen-copy">
+          <h3>Data portability and recovery</h3>
+          <p id="caption-settings-backup">The settings support configurable goals, JSON export and restore, and custom vocabulary imports. Replacing an existing progress record requires explicit confirmation. The sidebar displays configured Google Sheets cross-device storage in this screenshot.</p>
+        </div>
+        <figure>
+          <a href="projects/b1-reading/screenshots/settings-backup.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size data portability and recovery screenshot">
+            <img src="projects/b1-reading/screenshots/settings-backup.webp" width="1917" height="861" alt="Settings with daily new-word target, JSON backup export, restore confirmation and custom vocabulary CSV import" aria-describedby="caption-settings-backup" loading="lazy">
+          </a>
+          <figcaption><a href="projects/b1-reading/screenshots/settings-backup.webp" target="_blank" rel="noopener noreferrer">View full-size screenshot</a></figcaption>
+        </figure>
+      </section>
+    </section>
+    <section class="assurance">
+      <h2>Quality and data integrity considerations</h2>
+      <ul>
+        <li><strong>Source distinction:</strong> earlier reading booklets informed the vocabulary and original lesson themes. The app does not reproduce official exam questions or answer keys.</li>
+        <li><strong>Independent assessment:</strong> the 2025 booklet is deliberately excluded from lesson content to preserve an unseen practice resource and reduce the risk of confusing memorization with genuine comprehension.</li>
+        <li><strong>Meaningful mastery:</strong> correct typed recall on separate days and successful spaced reviews distinguish demonstrated recall from initial exposure.</li>
+        <li><strong>Resilient progress records:</strong> the documented storage design uses atomic local JSON for local use, optional Google Sheets synchronization and downloadable JSON backups. A restore confirmation helps avoid accidental replacement of current progress.</li>
+      </ul>
+      <p><strong>Scope and limitations:</strong> This is a personal preparation tool with a starter curriculum, not an official exam product, certified proficiency assessment or independently validated learning intervention. The repository documents test commands; the portfolio screenshots do not establish measured learning gains, verified production readiness or the results of an end-to-end synchronization test.</p>
+    </section>
+    <div class="actions">
+      <a class="button" href="https://github.com/Orgo4ever/B1-Reading-Trainer" target="_blank" rel="noopener noreferrer">Source code &amp; documentation</a>
+      <a class="button secondary" href="index.html#b1-reading-trainer">Back to portfolio</a>
+    </div>
+  </main>
+  <footer><div class="container">© 2026 Kyle Haustein · AI Implementation &amp; Quality</div></footer>
+</body>
+</html>
